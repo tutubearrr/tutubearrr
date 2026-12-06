@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://x.com/tutubearrr">X ↗</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/tutubearrr/monad-dev-onboarding">Monad onboarding ↗</a>
+  <a href="https://github.com/tutubearrr/monad-dev-onboarding">monad-dev-onboarding ↗</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/tutubearrr?tab=repositories">all repos ↗</a>
 </p>
@@ -20,9 +20,31 @@
   <img src="https://img.shields.io/badge/-Security-0e7490?style=flat-square&labelColor=0a0f14">
 </p>
 
-◇ I build on-chain tooling and small sharp utilities that remove friction: contract templates, one-click deployers, gas estimation, faucet wiring. Most of my time goes into the Monad developer onboarding path, so a new dev can go from "empty wallet" to "contract live" without reading ten docs pages.
+◇ I build on-chain tooling that removes friction: contract templates, one-click deployers, gas estimation, faucet wiring. Most of my time goes into the Monad developer onboarding path, so a new dev can go from empty wallet to live contract without reading ten docs pages.
 
-◇ Around that I do security work: reading contracts, tracing flows, checking what actually gets signed. I like proofs over vibes, and I ship the tool when the bug is understood.
+◇ Around that I do security work: reading contracts, tracing flows, checking what actually gets signed. Proof over vibes, and the tool ships once the bug is understood.
+
+**◇ selected work**
+
+| repo | what it is |
+| --- | --- |
+| [monad-dev-onboarding](https://github.com/tutubearrr/monad-dev-onboarding) | one-click contract deployment for the Monad ecosystem: ERC20, ERC721 and custom contracts, gas estimates, testnet faucet wiring |
+| [tutubearrr](https://github.com/tutubearrr/tutubearrr) | this profile: hand-built SVG hero, dark and light variants, no template |
+
+**◇ toolbox**
+
+```
+languages   Solidity · TypeScript · Python · Bash
+frameworks  Foundry · Hardhat · ethers.js · viem
+chains      Monad · Ethereum · Base · whatever testnet is live this week
+workflow    read the contract → reproduce on fork → prove it → ship the tool
+```
+
+**◇ now**
+
+- pushing Monad onboarding toward something a stranger can use in five minutes
+- reading contracts for fun and for bugs
+- keeping the tooling small enough to actually maintain
 
 <details>
 <summary>About / text version</summary>
