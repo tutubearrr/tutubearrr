@@ -1,53 +1,48 @@
-# 👋 Hey, I'm 22bearrrr
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+  <img src="./assets/profile-light.svg" width="1120" alt="tutubearrr - web3 builder, smart contracts, defi tooling, on-chain security">
+</picture>
 
-**Web3 Builder | Smart Contract Developer | DeFi Enthusiast**
+<p align="center">
+  <a href="https://x.com/tutubearrr">X ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/tutubearrr/monad-dev-onboarding">Monad onboarding ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/tutubearrr?tab=repositories">all repos ↗</a>
+</p>
 
-Building tools that make blockchain development accessible for everyone. Currently focused on Monad ecosystem and developer onboarding solutions.
+<p align="center">
+  <img src="https://img.shields.io/badge/-Monad-836EF9?style=flat-square&labelColor=0a0f14">
+  <img src="https://img.shields.io/badge/-Solidity-363636?style=flat-square&labelColor=0a0f14&logo=solidity">
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&labelColor=0a0f14&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/-Foundry-1c1c1c?style=flat-square&labelColor=0a0f14">
+  <img src="https://img.shields.io/badge/-Security-0e7490?style=flat-square&labelColor=0a0f14">
+</p>
 
----
+◇ I build on-chain tooling and small sharp utilities that remove friction: contract templates, one-click deployers, gas estimation, faucet wiring. Most of my time goes into the Monad developer onboarding path, so a new dev can go from "empty wallet" to "contract live" without reading ten docs pages.
 
-## 🛠️ What I Build
+◇ Around that I do security work: reading contracts, tracing flows, checking what actually gets signed. I like proofs over vibes, and I ship the tool when the bug is understood.
 
-### Developer Tools
-- **Smart Contract Templates** - Production-ready ERC20, ERC721, and custom contracts
-- **One-Click Deployers** - Simplified deployment pipelines for Monad and EVM chains
-- **Gas Optimizers** - Tools to estimate and reduce transaction costs
+<details>
+<summary>About / text version</summary>
 
-### DeFi Infrastructure
-- **Staking Protocols** - Secure and efficient staking mechanisms
-- **Yield Aggregators** - Multi-strategy vault systems
-- **DEX Integrations** - Liquidity pool management and routing
+Hey, I'm **tutubear**, `tutubearrr` on GitHub. Web3 builder and smart contract developer, mostly on the Monad ecosystem right now.
 
----
+What I care about:
 
-## 🎯 Current Focus
+- **Developer experience:** deployment should be one click, not a checklist. Templates, gas estimates, faucet hooks, clear errors.
+- **On-chain correctness:** what the contract does, what the UI claims, and what the wallet shows must be the same thing.
+- **Security:** reading other people's contracts until a flow stops making sense, then writing the proof.
 
-**Monad Developer Onboarding Tool** 🚀
-Making it dead simple for developers to:
-- Deploy their first smart contract in minutes
-- Access pre-built, audited templates
-- Get real-time gas estimates
-- Integrate testnet faucets seamlessly
+**Languages:** Solidity, TypeScript, Python, Bash.<br>
+**Tooling:** Foundry, Hardhat, ethers.js, viem, Node.<br>
+**Chains:** Monad, Ethereum, Base, plus whatever testnet is live this week.
 
----
+Current focus lives in **[monad-dev-onboarding](https://github.com/tutubearrr/monad-dev-onboarding)**.
 
-## 🔧 Tech Stack
+*Ship small, ship working, then make it pretty.*
 
-```
-Solidity • Hardhat • Foundry • ethers.js • Web3.py
-React • Next.js • TypeScript • Node.js
-Monad • Ethereum • Base • Polygon
-```
+</details>
 
----
-
-## 📫 Let's Connect
-
-Building something cool? Let's collaborate!
-
-- **GitHub**: [@22bearrrr](https://github.com/22bearrrr)
-- **Email**: 22bearrrr@gmail.com
-
----
-
-*"The best way to predict the future is to build it."*
+<p align="center"><sub>vibecoding is skill</sub></p>
