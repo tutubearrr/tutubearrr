@@ -24,13 +24,6 @@
 
 ◇ Around that I do security work: reading contracts, tracing flows, checking what actually gets signed. Proof over vibes, and the tool ships once the bug is understood.
 
-**◇ selected work**
-
-| repo | what it is |
-| --- | --- |
-| [monad-dev-onboarding](https://github.com/tutubearrr/monad-dev-onboarding) | one-click contract deployment for the Monad ecosystem: ERC20, ERC721 and custom contracts, gas estimates, testnet faucet wiring |
-| [tutubearrr](https://github.com/tutubearrr/tutubearrr) | this profile: hand-built SVG hero, dark and light variants, no template |
-
 **◇ toolbox**
 
 ```
@@ -39,32 +32,5 @@ frameworks  Foundry · Hardhat · ethers.js · viem
 chains      Monad · Ethereum · Base · whatever testnet is live this week
 workflow    read the contract → reproduce on fork → prove it → ship the tool
 ```
-
-**◇ now**
-
-- pushing Monad onboarding toward something a stranger can use in five minutes
-- reading contracts for fun and for bugs
-- keeping the tooling small enough to actually maintain
-
-<details>
-<summary>About / text version</summary>
-
-Hey, I'm **tutubear**, `tutubearrr` on GitHub. Web3 builder and smart contract developer, mostly on the Monad ecosystem right now.
-
-What I care about:
-
-- **Developer experience:** deployment should be one click, not a checklist. Templates, gas estimates, faucet hooks, clear errors.
-- **On-chain correctness:** what the contract does, what the UI claims, and what the wallet shows must be the same thing.
-- **Security:** reading other people's contracts until a flow stops making sense, then writing the proof.
-
-**Languages:** Solidity, TypeScript, Python, Bash.<br>
-**Tooling:** Foundry, Hardhat, ethers.js, viem, Node.<br>
-**Chains:** Monad, Ethereum, Base, plus whatever testnet is live this week.
-
-Current focus lives in **[monad-dev-onboarding](https://github.com/tutubearrr/monad-dev-onboarding)**.
-
-*Ship small, ship working, then make it pretty.*
-
-</details>
 
 <p align="center"><sub>vibecoding is skill</sub></p>
