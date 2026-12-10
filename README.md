@@ -9,6 +9,8 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/tutubearrr/monad-dev-onboarding">monad-dev-onboarding ↗</a>
   &nbsp; · &nbsp;
+  <a href="https://github.com/tutubearrr/gas-guard">gas-guard ↗</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/tutubearrr?tab=repositories">all repos ↗</a>
 </p>
 
