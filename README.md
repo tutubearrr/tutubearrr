@@ -11,6 +11,8 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/tutubearrr/gas-guard">gas-guard ↗</a>
   &nbsp; · &nbsp;
+  <a href="https://github.com/tutubearrr/approval-audit">approval-audit ↗</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/tutubearrr?tab=repositories">all repos ↗</a>
 </p>
 
